@@ -305,7 +305,7 @@ public class JFrameUser extends javax.swing.JFrame {
            user.setRole((Role)jComboBoxRole.getSelectedItem());
            
             
-           userController.insert(user);
+           userController.update(user);
            MessageUtils.getInstance().showInfo("El registro fue creado exitosamente");
            clear();
            fillTable();            
