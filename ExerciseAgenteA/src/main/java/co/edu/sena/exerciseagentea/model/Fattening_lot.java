@@ -13,7 +13,7 @@ import java.time.LocalDate;
 public class Fattening_lot {
     private int id;
     private String lot_code;
-    private LocalDate birthdate;
+    private String birthdate;
     private int density;
     private int initial_number;
     private int final_number;
@@ -24,7 +24,7 @@ public class Fattening_lot {
     public Fattening_lot() { 
     }
 
-    public Fattening_lot(int id, String lot_code, LocalDate birthdate, int density, int initial_number, int final_number, double initial_weight, Line line_id, Shed shed_id) {
+    public Fattening_lot(int id, String lot_code, String birthdate, int density, int initial_number, int final_number, double initial_weight, Line line_id, Shed shed_id) {
         this.id = id;
         this.lot_code = lot_code;
         this.birthdate = birthdate;
@@ -52,11 +52,11 @@ public class Fattening_lot {
         this.lot_code = lot_code;
     }
 
-    public LocalDate getBirthdate() {
+    public String getBirthdate() {
         return birthdate;
     }
 
-    public void setBirthdate(LocalDate birthdate) {
+    public void setBirthdate(String birthdate) {
         this.birthdate = birthdate;
     }
 
