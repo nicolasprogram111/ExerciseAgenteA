@@ -4,8 +4,7 @@
  */
 package co.edu.sena.exerciseagentea.view;
 
-import co.edu.sena.exerciseagentea.controller.Fattening_lotController;
-import co.edu.sena.exerciseagentea.controller.IFattening_lotController;
+import co.edu.sena.exerciseagentea.controller.FatteningLotController;
 import co.edu.sena.exerciseagentea.controller.IRoleController;
 import co.edu.sena.exerciseagentea.controller.IShedController;
 import co.edu.sena.exerciseagentea.controller.IUserController;
@@ -22,6 +21,7 @@ import java.time.LocalDate;
 import javax.swing.DefaultComboBoxModel;
 import javax.swing.JOptionPane;
 import javax.swing.table.DefaultTableModel;
+import co.edu.sena.exerciseagentea.controller.IFatteningLotController;
 
 /**
  * Fecha: 26/11/2026
@@ -31,7 +31,7 @@ import javax.swing.table.DefaultTableModel;
 public class JFrameFatteningLot extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(JFrameFatteningLot.class.getName());
-    private final IFattening_lotController fattening_lotController = new Fattening_lotController();
+    private final IFatteningLotController fattening_lotController = new FatteningLotController();
     private final IRoleController roleController = new RoleController();
     
     /**

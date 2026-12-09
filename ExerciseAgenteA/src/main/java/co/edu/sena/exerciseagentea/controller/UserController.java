@@ -4,8 +4,8 @@
  */
 package co.edu.sena.exerciseagentea.controller;
 
-import co.edu.sena.exerciseagentea.db.DBUser;
 import co.edu.sena.exerciseagentea.model.User;
+import co.edu.sena.exerciseagentea.persistence.UserFacade;
 import java.util.List;
 
 /**
@@ -14,7 +14,7 @@ import java.util.List;
  */
 
     public class UserController implements IUserController {
-    private final DBUser dbUser = new DBUser();
+    private final UserFacade userFacade = new UserFacade();
    
 
     @Override
@@ -41,11 +41,11 @@ import java.util.List;
             throw new Exception("El estado es obligatorio");
         }
         
-        if(user.getRole() == null)
+        if(user.getRoleId()== null)
         {
             throw new Exception("El rol es obligatorio");
         }
-        dbUser.insert(user);
+        userFacade.create(user);
     }
 
     @Override
@@ -73,7 +73,7 @@ import java.util.List;
             throw new Exception("El estado es obligatorio");
         }
         
-        if(user.getRole() == null)
+        if(user.getRoleId() == null)
         {
             throw new Exception("El rol es obligatorio");
         }
@@ -84,7 +84,7 @@ import java.util.List;
             throw new Exception("No existe el registro a actualizar");
         }
         
-        dbUser.update(user);
+        userFacade.edit(user);
     }
 
     @Override
@@ -101,7 +101,7 @@ import java.util.List;
             throw new Exception("No existe el registro a actualizar");
         }
         
-        dbUser.delete(id);
+        userFacade.remove(userExist);
     }
 
     @Override
@@ -112,12 +112,12 @@ import java.util.List;
             throw new Exception("El id es obligatorio");
         }
         
-        return dbUser.find(id);
+        return userFacade.find(id);
     }
 
     @Override
     public List<User> findAll() throws Exception {
-        return dbUser.findAll();
+        return userFacade.findAll();
     }
     
 }
