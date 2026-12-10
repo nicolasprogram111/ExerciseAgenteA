@@ -112,7 +112,7 @@ public class Shed implements Serializable {
 
     @Override
     public String toString() {
-        return "co.edu.sena.exerciseagentea.model.Shed[ id=" + id + " ]";
+        return number +"_"+ status;
     }
     
 }

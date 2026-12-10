@@ -99,7 +99,7 @@ public class Line implements Serializable {
 
     @Override
     public String toString() {
-        return "co.edu.sena.exerciseagentea.model.Line[ id=" + id + " ]";
+        return name;
     }
     
 }

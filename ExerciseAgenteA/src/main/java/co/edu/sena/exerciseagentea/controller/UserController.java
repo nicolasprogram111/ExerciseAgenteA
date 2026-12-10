@@ -120,5 +120,18 @@ import java.util.List;
         return userFacade.findAll();
     }
     
+        @Override
+    public User login(long document, String password) throws Exception {
+        if(document == 0)
+        {
+            throw new Exception("El documento es obligatorio");
+        }
+        if(password == null || "".equals(password))
+        {
+            throw new Exception("La contraseña es obligatoria");
+        }
+
+        return userFacade.login(document, password);
+    }
 }
 

@@ -99,7 +99,7 @@ public class Role implements Serializable {
 
     @Override
     public String toString() {
-        return "co.edu.sena.exerciseagentea.model.Role[ id=" + id + " ]";
+        return name;
     }
     
 }

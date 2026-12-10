@@ -38,6 +38,14 @@ public class ConvertUtils {
         return Date.from(localDate.atStartOfDay(ZoneId.systemDefault()).toInstant());
         
     }
+    
+    public LocalDate dateLocalDate(Date date){
+        if (date == null) {
+            return null;
+        }
+        return date.toInstant().atZone(ZoneId.systemDefault()).toLocalDate();
+        
+    }
 
     
 }

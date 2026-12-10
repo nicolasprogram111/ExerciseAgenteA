@@ -10,6 +10,7 @@ import co.edu.sena.exerciseagentea.controller.RoleController;
 import co.edu.sena.exerciseagentea.controller.UserController;
 import co.edu.sena.exerciseagentea.model.Role;
 import co.edu.sena.exerciseagentea.model.User;
+import co.edu.sena.exerciseagentea.utils.MenuUtils;
 import co.edu.sena.exerciseagentea.utils.MessageUtils;
 import javax.swing.DefaultComboBoxModel;
 import javax.swing.JOptionPane;
@@ -32,6 +33,9 @@ public class JFrameUser extends javax.swing.JFrame {
      */
     public JFrameUser() {
         initComponents();
+        setJMenuBar(MenuUtils.createMenuBar(this));
+        pack();
+        setLocationRelativeTo(null);
         fillTable();
         fillComboRoles();
     }
@@ -279,7 +283,7 @@ public class JFrameUser extends javax.swing.JFrame {
            user.setFullname(jTextFieldFullname.getText());
            user.setPassword(String.valueOf(jPasswordField1.getPassword()));
            user.setStatus(jComboBoxStatus.getSelectedItem().toString());
-           user.setRole((Role)jComboBoxRole.getSelectedItem());
+           user.setRoleId((Role)jComboBoxRole.getSelectedItem());
             
            userController.insert(user);
            MessageUtils.getInstance().showInfo("El registro fue creado exitosamente");
@@ -302,7 +306,7 @@ public class JFrameUser extends javax.swing.JFrame {
            user.setFullname(jTextFieldFullname.getText());
            user.setPassword(String.valueOf(jPasswordField1.getPassword()));
            user.setStatus(jComboBoxStatus.getSelectedItem().toString());
-           user.setRole((Role)jComboBoxRole.getSelectedItem());
+           user.setRoleId((Role)jComboBoxRole.getSelectedItem());
            
             
            userController.update(user);
@@ -349,7 +353,7 @@ public class JFrameUser extends javax.swing.JFrame {
                 jTextFieldDocument.setText(String.valueOf(user.getDocument()));
                 jTextFieldEmail.setText(user.getEmail());
                 jTextFieldFullname.setText(user.getFullname());
-                jComboBoxRole.setSelectedItem(user.getRole().getId());
+                jComboBoxRole.setSelectedItem(user.getRoleId().getId());
                 jComboBoxStatus.setSelectedItem(user.getStatus());
             } catch (Exception ex) {
                 MessageUtils.getInstance().showError(ex.getMessage());
@@ -372,30 +376,7 @@ public class JFrameUser extends javax.swing.JFrame {
         jButtonDelete.setEnabled(false);
     }
     
-    /**
-     * @param args the command line arguments
-     */
-    public static void main(String args[]) {
-        /* Set the Nimbus look and feel */
-        //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
-        /* If Nimbus (introduced in Java SE 6) is not available, stay with the default look and feel.
-         * For details see http://download.oracle.com/javase/tutorial/uiswing/lookandfeel/plaf.html 
-         */
-        try {
-            for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
-                    javax.swing.UIManager.setLookAndFeel(info.getClassName());
-                    break;
-                }
-            }
-        } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
-            logger.log(java.util.logging.Level.SEVERE, null, ex);
-        }
-        //</editor-fold>
-
-        /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new JFrameUser().setVisible(true));
-    }
+    
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton jButtonClean;

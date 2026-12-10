@@ -13,8 +13,19 @@
     </organization>
     <developers>
         <developer>
+            <name>Juan Sebastian Gil Ibarguen</name>
+            <email>gilibarguenjuansebastian@gmail.com</email>
+            
+        </developer>
+        <developer>
+            <name>Santiago Santa Sanchez</name>
+            <email>tiago2008tulua@gmail.com</email>
+            
+        </developer>
+        <developer>
             <name>Nicolas Medina Micolta</name>
             <email>nicolasmedinamicolta@gmail.com</email>
+            
         </developer>
     </developers>
     <properties>

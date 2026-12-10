@@ -18,4 +18,5 @@ public interface IUserController {
     public void delete(int id) throws Exception;
     public User find(int id) throws Exception;
     public List<User> findAll() throws Exception;
+    public User login(long document, String password) throws Exception;
 }
