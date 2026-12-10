@@ -23,8 +23,8 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  * Fecha: 26/11/2026
- * @author afescobarv
- * Objetivo: vista usuario
+ * @author Nicolas Medina
+ * Objetivo: vista FatteningLot
  */
 public class JFrameFatteningLot extends javax.swing.JFrame {
     

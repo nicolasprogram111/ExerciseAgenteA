@@ -9,8 +9,8 @@ import co.edu.sena.exerciseagentea.persistence.ShedFacade;
 import java.util.List;
 
 /**
- *
- * @author Aprendiz
+ *Controlador de galpon
+@author Nicolas Medina
  */
 public class ShedController implements IShedController{
    

@@ -9,8 +9,8 @@ import co.edu.sena.exerciseagentea.persistence.UserFacade;
 import java.util.List;
 
 /**
- *
- * @author nicol
+ *Controlador de Usuario
+ @author Nicolas Medina
  */
 
     public class UserController implements IUserController {

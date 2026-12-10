@@ -2,15 +2,9 @@ package co.edu.sena.exerciseagentea.utils;
 
 import co.edu.sena.exerciseagentea.controller.SessionController;
 import co.edu.sena.exerciseagentea.view.JFrameFatteningLot;
-import co.edu.sena.exerciseagentea.view.JFrameFatteningLot;
-import co.edu.sena.exerciseagentea.view.JFrameLine;
 import co.edu.sena.exerciseagentea.view.JFrameLine;
 import co.edu.sena.exerciseagentea.view.JFrameLogin;
-import co.edu.sena.exerciseagentea.view.JFrameLogin;
-import co.edu.sena.exerciseagentea.view.JFrameLogin;
 import co.edu.sena.exerciseagentea.view.JFrameShed;
-import co.edu.sena.exerciseagentea.view.JFrameShed;
-import co.edu.sena.exerciseagentea.view.JFrameUser;
 import co.edu.sena.exerciseagentea.view.JFrameUser;
 import javax.swing.JFrame;
 import javax.swing.JMenu;
@@ -19,6 +13,7 @@ import javax.swing.JMenuItem;
 
 /**
  * Crea el menú de navegación que comparten todas las vistas (menos el login).
+ * Fecha:10/12/26
  * @author Nicolas Medina
  */
 public class MenuUtils {

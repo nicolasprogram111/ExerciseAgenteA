@@ -10,8 +10,8 @@ import co.edu.sena.exerciseagentea.persistence.RoleFacade;
 import java.util.List;
 
 /**
- *
- * @author Aprendiz
+ *Controlador de rol
+@author Nicolas Medina
  */
 public class RoleController implements IRoleController{
     

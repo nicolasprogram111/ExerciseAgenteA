@@ -18,8 +18,8 @@ import javax.persistence.NamedQuery;
 import javax.persistence.Table;
 
 /**
- *
- * @author Aprendiz
+ *modelo de Usuario
+@author Nicolas Medina
  */
 @Entity
 @Table(name = "user")

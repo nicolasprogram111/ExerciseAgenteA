@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * Objetivo: Interface del controller de lote de engorde
+ * @author Nicolas Medina
  */
 public interface IFatteningLotController
 {

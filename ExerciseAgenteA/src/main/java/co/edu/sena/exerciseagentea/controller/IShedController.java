@@ -8,8 +8,8 @@ import co.edu.sena.exerciseagentea.model.Shed;
 import java.util.List;
 
 /**
- *
- * @author Aprendiz
+ *Objetivo: Interface del controller de lote Galpon
+ @author Nicolas Medina
  */
   public interface IShedController {
     public void insert(Shed shed) throws Exception;

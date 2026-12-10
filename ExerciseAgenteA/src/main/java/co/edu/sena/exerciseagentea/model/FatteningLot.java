@@ -22,8 +22,8 @@ import javax.persistence.Temporal;
 import javax.persistence.TemporalType;
 
 /**
- *
- * @author Aprendiz
+ *modelo de levante
+@author Nicolas Medina
  */
 @Entity
 @Table(name = "fattening_lot")

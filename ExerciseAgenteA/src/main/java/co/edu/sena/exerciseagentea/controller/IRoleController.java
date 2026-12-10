@@ -8,8 +8,8 @@ import co.edu.sena.exerciseagentea.model.Role;
 import java.util.List;
 
 /**
- *
- * @author Aprendiz
+ *Objetivo: Interface del controller de lote Rol
+@author Nicolas Medina
  */
 public interface IRoleController {
     public Role find(int id )throws Exception;

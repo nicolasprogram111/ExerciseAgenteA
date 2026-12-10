@@ -18,7 +18,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  * Fecha: 26/11/2026
- * @author afescobarv
+ * @author Nicolas Medina
  * Objetivo: vista usuario
  */
 public class JFrameUser extends javax.swing.JFrame {

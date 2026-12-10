@@ -12,7 +12,7 @@ import javax.persistence.Query;
 
 /**
  *
- * @author Aprendiz
+ * @author Nicolas Medina
  */
 public class UserFacade extends AbstractFacade<User>{
     

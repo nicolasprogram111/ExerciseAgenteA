@@ -11,8 +11,9 @@ import co.edu.sena.exerciseagentea.model.User;
 import co.edu.sena.exerciseagentea.utils.MessageUtils;
 
 /**
- *
+ *Fecha:10/12/26
  * @author Nicolas Medina
+ * vista de login
  */
 public class JFrameLogin extends javax.swing.JFrame {
     

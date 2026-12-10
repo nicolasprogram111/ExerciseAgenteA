@@ -8,8 +8,8 @@ import co.edu.sena.exerciseagentea.model.Line;
 import java.util.List;
 
 /**
- *
- * @author nicol
+ *Objetivo: Interface del controller de lote de Linea
+@author Nicolas Medina
  */
 public interface ILineController {
     public void insert(Line line) throws Exception;

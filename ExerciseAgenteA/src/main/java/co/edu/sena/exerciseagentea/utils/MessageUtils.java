@@ -7,8 +7,8 @@ package co.edu.sena.exerciseagentea.utils;
 import javax.swing.JOptionPane;
 
 /**
- *
- * @author Aprendiz
+ * Fecha:10/12/26
+ * @author Nicolas Medina
  */
 public class MessageUtils {
     private static MessageUtils instance = null;

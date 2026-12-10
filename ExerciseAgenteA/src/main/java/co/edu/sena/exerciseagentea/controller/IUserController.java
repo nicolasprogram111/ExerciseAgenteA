@@ -9,8 +9,8 @@ import co.edu.sena.exerciseagentea.model.User;
 import java.util.List;
 
 /**
- *
- * @author nicol
+ *Objetivo: Interface del controller de lote Usuario
+@author Nicolas Medina
  */
 public interface IUserController {
     public void insert(User user) throws Exception;

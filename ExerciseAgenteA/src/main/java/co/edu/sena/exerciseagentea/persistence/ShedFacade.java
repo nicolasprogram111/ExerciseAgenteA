@@ -4,13 +4,11 @@
  */
 package co.edu.sena.exerciseagentea.persistence;
 
-import co.edu.sena.exerciseagentea.model.Line;
-import co.edu.sena.exerciseagentea.model.Role;
 import co.edu.sena.exerciseagentea.model.Shed;
 
 /**
  *
- * @author Aprendiz
+ * @author Nicolas Medina
  */
 public class ShedFacade extends AbstractFacade<Shed>{
     

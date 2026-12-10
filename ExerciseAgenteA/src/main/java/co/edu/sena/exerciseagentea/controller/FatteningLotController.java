@@ -7,7 +7,7 @@ import java.util.List;
 
 /**
  * Fecha: 3/12/2026
- * @author luilonmu
+  @author Nicolas Medina
  * Objetivo: Controller levante
  */
 public class FatteningLotController implements IFatteningLotController

@@ -3,7 +3,7 @@ package co.edu.sena.exerciseagentea.controller;
 import co.edu.sena.exerciseagentea.model.User;
 
 /**
- * 
+ * Cierra sesion en login
  * @author Nicolas Medina
  */
 public class SessionController {

@@ -18,8 +18,8 @@ import javax.persistence.OneToMany;
 import javax.persistence.Table;
 
 /**
- *
- * @author Aprendiz
+ *modelo de galpon
+@author Nicolas Medina
  */
 @Entity
 @Table(name = "shed")

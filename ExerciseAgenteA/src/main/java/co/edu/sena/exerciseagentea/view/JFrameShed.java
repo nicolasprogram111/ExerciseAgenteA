@@ -15,7 +15,8 @@ import javax.swing.table.DefaultTableModel;
 /**
  * Fecha: 28/10/2026
  *
- * @author afescobarv Objetivo: vista galpón
+ * @author Nicolas Medina
+ * Objetivo: vista galpón
  */
 public class JFrameShed extends javax.swing.JFrame {
 

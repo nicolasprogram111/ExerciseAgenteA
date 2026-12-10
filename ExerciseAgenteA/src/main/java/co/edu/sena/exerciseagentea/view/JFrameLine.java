@@ -14,7 +14,7 @@ import javax.swing.table.DefaultTableModel;
 
 /**
  * Fecha: 29/10/2026
- * @author afescobarv
+ * @author Nicolas Medina
  * Objetivo: vista linea
  */
 public class JFrameLine extends javax.swing.JFrame {

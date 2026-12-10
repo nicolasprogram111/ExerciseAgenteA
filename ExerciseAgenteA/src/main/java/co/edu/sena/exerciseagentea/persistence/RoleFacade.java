@@ -9,7 +9,7 @@ import co.edu.sena.exerciseagentea.model.Role;
 
 /**
  *
- * @author Aprendiz
+ * @author Nicolas Medina
  */
 public class RoleFacade extends AbstractFacade<Role>{
     

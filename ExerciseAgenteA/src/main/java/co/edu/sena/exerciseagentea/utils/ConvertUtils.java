@@ -10,7 +10,7 @@ import java.util.Date;
 
 /**
  *
- * @author Aprendiz
+ * @author Nicolas meidna
  */
 public class ConvertUtils {
     private static ConvertUtils instance = null;
